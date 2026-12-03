@@ -13,3 +13,16 @@ data/uploads/*
 data/processed/*
 !data/uploads/.gitkeep
 !data/processed/.gitkeep
+# Python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Uploaded log files
+data/logs/*
+!data/logs/.gitkeep
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
