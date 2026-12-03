@@ -31,8 +31,8 @@ services:
     ports:
       - "5044:5044"
     volumes:
-      - ./docker/logstash/pipeline:/usr/share/logstash/pipeline
-      - ./docker/logstash/config:/usr/share/logstash/config
+      - ./logstash/config/pipelines.yml:/usr/share/logstash/config/pipelines.yml
+      - ./logstash/pipeline:/usr/share/logstash/pipeline
       - ./data/logs:/usr/share/logstash/data-input
     depends_on:
       - elasticsearch
